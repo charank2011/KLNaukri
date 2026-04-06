@@ -1,0 +1,52 @@
+{% extends 'navbar/adminavbar.html' %}
+{% load static %}
+
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Class Timetable</title>
+    <link rel="stylesheet" href="{% static 'timetable.css' %}">
+</head>
+<body>
+<div class="a1"></div>
+
+<div class="container my-4">
+    <h2 class="text-center mb-3">Weekly Timetable</h2>
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped text-center align-middle">
+            <thead class="thead-dark">
+                <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">7:00 AM – 9:00 AM</th>
+                    <th scope="col">9:20 AM – 11:20 AM</th>
+                    <th scope="col">11:00 AM – 12:50 PM</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Monday</th>
+                    <td>C007</td>
+                    <td>C424</td>
+                    <td>R609</td>
+                </tr>
+                <tr>
+                    <th scope="row">Tuesday</th>
+                    <td>C107</td>
+                    <td>C524</td>
+                    <td>R609</td>
+                </tr>
+                <tr>
+                    <th scope="row">Wednesday</th>
+                    <td>C007</td>
+                    <td>C524</td>
+                    <td>R609</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+</body>
+</html>
+{% endblock %}
